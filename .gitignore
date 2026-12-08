@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+makefun-keypair.json
+transcripts.tar.gz
